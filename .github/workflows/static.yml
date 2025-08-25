@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Conectar Wi-Fi</title>
+</head>
+<body>
+  <a href="WIFI:T:WPA;S:Lucas-5G;P:lucas2505@;;" 
+     style="
+        display:inline-block;
+        padding:12px 24px;
+        background:#2563eb;
+        color:#fff;
+        font-size:16px;
+        font-weight:bold;
+        text-decoration:none;
+        border-radius:10px;
+        box-shadow:0 4px 6px rgba(0,0,0,0.2);
+        transition: background 0.3s ease;">
+     📶 Conectar ao Wi-Fi
+  </a>
+</body>
+</html>
